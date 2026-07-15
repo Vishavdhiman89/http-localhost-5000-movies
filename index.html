@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>VKD_MOVIES</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎬 VKD_MOVIES</h1>
+    <p>Watch & Download Movies</p>
+
+    <input 
+type="text" 
+id="searchBox" 
+placeholder="Search Movies..."
+onkeyup="searchMovies()">
+</header>
+
+
+<h2>Latest Movies</h2>
+
+<div class="container" id="movieList">
+
+    <!-- Movie 1 -->
+    <div class="card">
+
+        <img src="images/thumbnail.jpg">
+
+        <h3>Movie 1</h3>
+
+        <video controls>
+            <source src="videos/sample.mp4" type="video/mp4">
+        </video>
+
+        <a href="videos/sample.mp4" download>
+            <button>⬇ Download</button>
+        </a>
+
+    </div>
+
+
+    <!-- Movie 2 -->
+    <div class="card">
+
+        <img src="images/thumbnail2.jpg">
+
+        <h3>Movie 2</h3>
+
+        <video controls>
+            <source src="videos/movie2.mp4" type="video/mp4">
+        </video>
+
+        <a href="videos/movie2.mp4" download>
+            <button>⬇ Download</button>
+        </a>
+
+    </div>
+
+
+    <!-- Movie 3 -->
+    <div class="card">
+
+        <img src="images/thumbnail3.jpg">
+
+        <h3>Movie 3</h3>
+
+        <video controls>
+            <source src="videos/movie3.mp4" type="video/mp4">
+        </video>
+
+        <a href="videos/movie3.mp4" download>
+            <button>⬇ Download</button>
+        </a>
+
+    </div>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>VKD_MOVIES Admin Login</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>🔐 Admin Login</h1>
+
+</header>
+
+
+
+<div class="admin-box">
+
+
+<input 
+type="password" 
+id="password"
+placeholder="Enter Admin Password">
+
+
+<br><br>
+
+
+<button onclick="loginAdmin()">
+
+Login
+
+</button>
+
+
+<p id="loginMessage"></p>
+
+
+</div>
+
+
+
+<script>
+
+
+function loginAdmin(){
+
+
+let pass=document.getElementById("password").value;
+
+
+if(pass=="VKD123"){
+
+
+window.location="admin.html";
+
+
+}
+
+else{
+
+
+document.getElementById("loginMessage").innerHTML=
+"Wrong Password";
+
+
+}
+
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>

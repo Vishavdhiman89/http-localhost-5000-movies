@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>VKD_MOVIES Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<header>
+    <h1>🎬 VKD_MOVIES Admin Panel</h1>
+</header>
+
+
+<div class="admin-box">
+
+<h2>Upload New Movie</h2>
+
+
+<input id="movieName" type="text" placeholder="Movie Name">
+<br><br>
+
+<input id="description" type="text" placeholder="Movie Description">
+
+
+<br><br>
+
+
+<input id="category" type="text" placeholder="Movie Category">
+
+<br><br>
+
+
+<input id="videoFile" type="file" accept="video/*">
+
+<br><br>
+
+
+<input id="imageFile" type="file" accept="image/*">
+
+<br><br>
+
+
+<button onclick="uploadMovie()">
+Upload Movie
+</button>
+
+
+<p id="message"></p>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
